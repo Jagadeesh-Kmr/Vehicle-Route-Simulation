@@ -1,0 +1,16 @@
+/* styles/globals.css */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Replace the problematic @apply with normal CSS */
+body {
+  background-color: #0a0a0a; /* nearly gray-950 */
+  color: white;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+}
+
+.leaflet-container {
+  border-radius: 1rem;
+}
